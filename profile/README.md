@@ -6,7 +6,7 @@
 
 **Fast, free downloads on your PC and your Android phone.**
 
-**[Website](https://grabline.github.io/) · [Download for desktop](https://github.com/GrabLine/GrabLine/releases/latest) · [Download for Android](https://github.com/GrabLine/grabline-android/releases/latest) · [Documentation](https://github.com/GrabLine/GrabLine/blob/main/docs/README.md)**
+**[Website](https://grabline.github.io/) · [Download for desktop](https://github.com/GrabLine/GrabLine/releases/latest) · [Download for Android](https://github.com/GrabLine/grabline-android/releases/latest) · [Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/grabline-connect/) · [Documentation](https://github.com/GrabLine/GrabLine/blob/main/docs/README.md)**
 
 <img src="https://raw.githubusercontent.com/GrabLine/GrabLine/main/docs/screenshots/downloads.png" width="820" alt="GrabLine on a PC with downloads in progress" />
 
@@ -15,7 +15,8 @@
 GrabLine downloads files over parallel connections, picks video and audio quality,
 handles torrents and server folders, and keeps it all in one list. The Android app
 downloads on its own and pairs with the PC over a QR code, so a link you find on your
-phone can download on the computer at home.
+phone can download on the computer at home. The browser extension sends videos, files and
+whole pages of links from your browser to the desktop app.
 
 ## Projects
 
@@ -23,7 +24,7 @@ phone can download on the computer at home.
 | --- | --- | --- |
 | [GrabLine](https://github.com/GrabLine/GrabLine) | Desktop app for Windows, macOS and Linux | [![Desktop](https://img.shields.io/github/v/release/GrabLine/GrabLine?label=&color=2563EB)](https://github.com/GrabLine/GrabLine/releases/latest) |
 | [GrabLine for Android](https://github.com/GrabLine/grabline-android) | Android app, Android 8 or later | [![Android](https://img.shields.io/github/v/release/GrabLine/grabline-android?label=&color=2563EB)](https://github.com/GrabLine/grabline-android/releases/latest) |
-| [GrabLine Connect](https://github.com/GrabLine/GrabLine/tree/main/extension) | Browser extension for Firefox, Chrome, Edge and Brave, kept in the desktop repository | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/grabline-connect/) |
+| [GrabLine Connect](https://github.com/GrabLine/GrabLine/tree/main/extension) | Browser extension for Firefox, Chrome, Edge and Brave. Its code is in the desktop repository | [![Firefox Add-ons](https://img.shields.io/amo/v/grabline-connect?label=&color=2563EB)](https://addons.mozilla.org/en-US/firefox/addon/grabline-connect/) |
 | [grabline.github.io](https://github.com/GrabLine/grabline.github.io) | The website and its download links | [grabline.github.io](https://grabline.github.io/) |
 
 ## Principles
